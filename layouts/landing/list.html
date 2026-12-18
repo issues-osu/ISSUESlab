@@ -28,12 +28,12 @@
       {{ if eq .block "people" }}
         {{- $targetGroups := .content.user_groups -}}
         {{- $matched := slice -}}
-        {{- range $allAuthors.ByWeight -}}
-          {{- $ug := .Params.user_groups -}}
+        {{- range $a := $allAuthors.ByWeight -}}
+          {{- $ug := $a.Params.user_groups -}}
           {{- if and $ug $targetGroups -}}
             {{- range $g := $targetGroups -}}
               {{- if in $ug $g -}}
-                {{- $matched = $matched | append . -}}
+                {{- $matched = $matched | append $a -}}
               {{- end -}}
             {{- end -}}
           {{- end -}}
