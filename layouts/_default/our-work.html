@@ -1,0 +1,93 @@
+{{ define "main" }}
+<section class="page-banner">
+  <div class="container">
+    <div class="breadcrumb"><a href="{{ "/" | relURL }}">Home</a> / Our Work</div>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p>{{ . }}</p>{{ end }}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {{ with .Content }}
+      <div class="prose" style="margin-bottom:44px;">{{ . }}</div>
+    {{ end }}
+
+    {{- $themes := (where .Site.RegularPages "Section" "research-themes").ByWeight -}}
+
+    <div style="margin-bottom:56px;">
+      <span class="eyebrow">Working Groups a–g</span>
+      <h2 class="section-title" style="margin-bottom:24px;">Substantive Issue Areas</h2>
+      <div class="cards-grid-3">
+        {{ range where $themes ".Params.category" "Substantive Theme" }}
+          {{- $slug := path.Base (path.Dir .File.Path) -}}
+          {{- $imgURL := "" -}}
+          {{- if fileExists (printf "static/images/themes/%s.jpg" $slug) -}}
+            {{- $imgURL = printf "/images/themes/%s.jpg" $slug -}}
+          {{- else if fileExists (printf "static/images/themes/%s.png" $slug) -}}
+            {{- $imgURL = printf "/images/themes/%s.png" $slug -}}
+          {{- end -}}
+          <article class="editorial-card">
+            <a href="{{ .RelPermalink }}">
+              {{ if $imgURL }}
+                <img src="{{ $imgURL | relURL }}" alt="{{ .Title }}" class="editorial-card-img" loading="lazy">
+              {{ else }}
+                <div class="editorial-card-placeholder" style="flex-direction:column; gap:6px; padding:20px; text-align:center;">
+                  <span style="font-size:0.75rem; text-transform:uppercase; letter-spacing:0.12em; color:#FFD6DE;">Group {{ .Params.code }}</span>
+                  <span>{{ .Title }}</span>
+                </div>
+              {{ end }}
+            </a>
+            <div class="editorial-card-body">
+              <div class="meta-row">
+                <span class="pill">Group {{ .Params.code }}</span>
+                <span class="pill pill-gray">{{ len .Params.members }} members</span>
+              </div>
+              <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+              <p>{{ .Params.summary }}</p>
+              <a href="{{ .RelPermalink }}" class="link-arrow" style="font-size:0.88rem;">Explore group &amp; members →</a>
+            </div>
+          </article>
+        {{ end }}
+      </div>
+    </div>
+
+    <div>
+      <span class="eyebrow">Methodological Tracks a–g, h, i</span>
+      <h2 class="section-title" style="margin-bottom:24px;">Cross-Cutting &amp; Quantitative Methodologies</h2>
+      <div class="cards-grid-3">
+        {{ range where $themes ".Params.category" "Methodological Track" }}
+          {{- $slug := path.Base (path.Dir .File.Path) -}}
+          {{- $imgURL := "" -}}
+          {{- if fileExists (printf "static/images/themes/%s.jpg" $slug) -}}
+            {{- $imgURL = printf "/images/themes/%s.jpg" $slug -}}
+          {{- else if fileExists (printf "static/images/themes/%s.png" $slug) -}}
+            {{- $imgURL = printf "/images/themes/%s.png" $slug -}}
+          {{- end -}}
+          <article class="editorial-card">
+            <a href="{{ .RelPermalink }}">
+              {{ if $imgURL }}
+                <img src="{{ $imgURL | relURL }}" alt="{{ .Title }}" class="editorial-card-img" loading="lazy">
+              {{ else }}
+                <div class="editorial-card-placeholder" style="flex-direction:column; gap:6px; padding:20px; text-align:center; background:linear-gradient(135deg, #181A1D 0%, #3F444A 100%);">
+                  <span style="font-size:0.75rem; text-transform:uppercase; letter-spacing:0.12em; color:#FFD6DE;">Group {{ .Params.code }}</span>
+                  <span>{{ .Title }}</span>
+                </div>
+              {{ end }}
+            </a>
+            <div class="editorial-card-body">
+              <div class="meta-row">
+                <span class="pill" style="background:var(--charcoal); color:#fff;">Group {{ .Params.code }}</span>
+                <span class="pill pill-gray">{{ len .Params.members }} members</span>
+              </div>
+              <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+              <p>{{ .Params.summary }}</p>
+              <a href="{{ .RelPermalink }}" class="link-arrow" style="font-size:0.88rem;">Explore methodology &amp; members →</a>
+            </div>
+          </article>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,121 @@
+baseURL: "http://localhost:1313/"
+locale: "en-us"
+title: "ISSUES Lab — Investigating Spatial Structures in Urban Environments"
+enableRobotsTXT: true
+enableEmoji: true
+
+params:
+  lab_short: "ISSUES Lab"
+  lab_full: "Investigating Spatial Structures in Urban Environments"
+  tagline: "Translating structural inequality into social and legal policy"
+  institution: "The Ohio State University"
+  colleges: "Colleges of Social Work and Public Health"
+  email: "barboza-salerno.1@osu.edu"
+  address: "1947 College Road, Columbus, OH 43210"
+  github: "https://github.com/issues-osu"
+  linkedin: "https://www.linkedin.com/in/gia-barboza-895bb07/"
+  bluesky: "https://bsky.app/profile/data4socialjustice.bsky.social"
+  twitter: "https://x.com/bigdata4justice"
+  description: "The ISSUES Lab at The Ohio State University applies spatial statistics, GeoAI, and machine learning to understand how neighborhood environments shape health, safety, and social well-being."
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    style: github
+
+taxonomies:
+  tag: tags
+  category: categories
+
+outputs:
+  home:
+    - HTML
+    - RSS
+
+permalinks:
+  authors: "/people/:slug/"
+
+menu:
+  main:
+    - name: "Research Hub"
+      identifier: "research"
+      url: "/research-themes/"
+      weight: 10
+    - name: "Research Themes"
+      parent: "research"
+      url: "/research-themes/"
+      weight: 11
+    - name: "Publications"
+      parent: "research"
+      url: "/publication/"
+      weight: 12
+    - name: "Presentations"
+      parent: "research"
+      url: "/presentations/"
+      weight: 13
+    - name: "Policy Briefs"
+      parent: "research"
+      url: "/policy-briefs/"
+      weight: 14
+    - name: "Works in Progress"
+      parent: "research"
+      url: "/works-in-progress/"
+      weight: 15
+
+    - name: "Data & Resources"
+      identifier: "resources"
+      url: "/resources/datasets/"
+      weight: 20
+    - name: "Curated Data Sources"
+      parent: "resources"
+      url: "/resources/datasets/"
+      weight: 21
+    - name: "Data & Code"
+      parent: "resources"
+      url: "/data-code/"
+      weight: 22
+    - name: "Tutorials"
+      parent: "resources"
+      url: "/resources/tutorials/"
+      weight: 23
+
+    - name: "News & Events"
+      identifier: "news"
+      url: "/news/"
+      weight: 30
+    - name: "Latest News"
+      parent: "news"
+      url: "/news/"
+      weight: 31
+    - name: "Talks & Events"
+      parent: "news"
+      url: "/event/"
+      weight: 32
+    - name: "Blog"
+      parent: "news"
+      url: "/post/"
+      weight: 33
+
+    - name: "People"
+      identifier: "people"
+      url: "/people/"
+      weight: 40
+
+    - name: "About"
+      identifier: "about"
+      url: "/about/"
+      weight: 50
+    - name: "About the Lab"
+      parent: "about"
+      url: "/about/"
+      weight: 51
+    - name: "Our Work"
+      parent: "about"
+      url: "/our-work/"
+      weight: 52
+    - name: "Shared Goals & Values"
+      parent: "about"
+      url: "/community/"
+      weight: 53

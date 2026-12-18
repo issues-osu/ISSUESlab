@@ -1,0 +1,37 @@
+{{ define "main" }}
+<section class="page-banner">
+  <div class="container">
+    <div class="breadcrumb"><a href="{{ "/" | relURL }}">Home</a> / Research Themes</div>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p>{{ . }}</p>{{ end }}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {{ with .Content }}
+      <div class="prose" style="margin-bottom:44px;">{{ . }}</div>
+    {{ end }}
+
+    <div style="margin-bottom:56px;">
+      <span class="eyebrow">Groups a–g</span>
+      <h2 class="section-title" style="margin-bottom:24px;">Substantive Research Themes</h2>
+      <div class="themes-grid">
+        {{ range where .Pages.ByWeight ".Params.category" "Substantive Theme" }}
+          {{ partial "theme-card.html" . }}
+        {{ end }}
+      </div>
+    </div>
+
+    <div>
+      <span class="eyebrow">Groups a–g, h, i</span>
+      <h2 class="section-title" style="margin-bottom:24px;">Cross-Cutting &amp; Methodological Tracks</h2>
+      <div class="themes-grid">
+        {{ range where .Pages.ByWeight ".Params.category" "Methodological Track" }}
+          {{ partial "theme-card.html" . }}
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

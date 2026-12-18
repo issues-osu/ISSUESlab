@@ -1,0 +1,39 @@
+<div class="osu-top-strip">
+  <div class="container osu-top-strip-inner">
+    <span><strong>{{ .Site.Params.institution }}</strong> — <a href="https://csw.osu.edu" target="_blank" rel="noopener">College of Social Work</a> &amp; <a href="https://cph.osu.edu" target="_blank" rel="noopener">College of Public Health</a></span>
+    <span><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></span>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a href="{{ "/" | relURL }}" class="brand">
+      <div class="brand-mark">IS</div>
+      <div class="brand-text">
+        <span class="brand-title">{{ .Site.Params.lab_short }}</span>
+        <span class="brand-sub">Spatial Structures &amp; Urban Environments</span>
+      </div>
+    </a>
+
+    <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu ☰</button>
+
+    <ul id="nav-links" class="nav-links">
+      {{ range .Site.Menus.main }}
+        <li class="nav-item">
+          <a href="{{ .URL | relURL }}" class="nav-link">
+            {{ .Name }}{{ if .HasChildren }} <span style="font-size:0.7rem; opacity:0.65;">▾</span>{{ end }}
+          </a>
+          {{ if .HasChildren }}
+            <ul class="nav-dropdown">
+              {{ range .Children }}
+                <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+              {{ end }}
+            </ul>
+          {{ end }}
+        </li>
+      {{ end }}
+      <li>
+        <a href="{{ "/resources/datasets/" | relURL }}" class="btn btn-primary nav-cta">Data Catalogue</a>
+      </li>
+    </ul>
+  </div>
+</header>

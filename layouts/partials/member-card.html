@@ -1,0 +1,27 @@
+{{- $author := .author -}}
+{{- $note := .note | default "" -}}
+{{- $avatar := $author.Resources.GetMatch "avatar*" -}}
+{{- $initials := "" -}}
+{{- range (split (replace $author.Title "Dr. " "") " ") -}}
+  {{- if gt (len .) 0 -}}
+    {{- $initials = printf "%s%s" $initials (substr . 0 1) -}}
+  {{- end -}}
+{{- end -}}
+{{- if gt (len $initials) 2 -}}
+  {{- $initials = substr $initials 0 2 -}}
+{{- end -}}
+
+<a href="{{ $author.RelPermalink }}" class="member-card">
+  {{- if $avatar -}}
+    <img src="{{ $avatar.RelPermalink }}" alt="{{ $author.Title }}" class="member-avatar" loading="lazy">
+  {{- else -}}
+    <div class="member-avatar-initials" aria-hidden="true">{{ $initials | upper }}</div>
+  {{- end -}}
+  <div class="member-name">{{ $author.Title }}</div>
+  {{- with $author.Params.role -}}
+    <p class="member-role">{{ . }}</p>
+  {{- end -}}
+  {{- if $note -}}
+    <span class="pill pill-gray" style="margin-top:8px;">{{ $note }}</span>
+  {{- end -}}
+</a>

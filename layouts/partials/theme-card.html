@@ -1,0 +1,37 @@
+{{- $theme := . -}}
+{{- $isMethod := eq $theme.Params.category "Methodological Track" -}}
+<a href="{{ $theme.RelPermalink }}" class="theme-card{{ if $isMethod }} theme-card-method{{ end }}">
+  <div>
+    <div class="theme-card-top">
+      <span class="theme-code">{{ $theme.Params.code }}</span>
+      <span class="theme-cat">{{ $theme.Params.category }}</span>
+    </div>
+    <h3>{{ $theme.Title }}</h3>
+    <p>{{ $theme.Params.summary }}</p>
+  </div>
+
+  <div class="theme-card-footer">
+    <div class="avatar-stack">
+      {{- $members := $theme.Params.members -}}
+      {{- $maxShow := 5 -}}
+      {{- range $idx, $m := $members -}}
+        {{- if lt $idx $maxShow -}}
+          {{- $slug := $m.slug -}}
+          {{- $author := site.GetPage (printf "/authors/%s" $slug) -}}
+          {{- if $author -}}
+            {{- $av := $author.Resources.GetMatch "avatar*" -}}
+            {{- if $av -}}
+              <img src="{{ $av.RelPermalink }}" alt="{{ $author.Title }}" title="{{ $author.Title }}" class="avatar-stack-item" loading="lazy">
+            {{- else -}}
+              <span class="avatar-stack-item" title="{{ $author.Title }}">{{ substr (replace $author.Title "Dr. " "") 0 1 | upper }}</span>
+            {{- end -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- if gt (len $members) $maxShow -}}
+        <span class="avatar-stack-item avatar-stack-more">+{{ sub (len $members) $maxShow }}</span>
+      {{- end -}}
+    </div>
+    <span class="theme-member-count">{{ len $members }} members →</span>
+  </div>
+</a>

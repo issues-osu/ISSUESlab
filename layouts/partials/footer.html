@@ -1,0 +1,60 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:14px;">
+          <div class="brand-mark">IS</div>
+          <div class="brand-text">
+            <span class="brand-title" style="color:#fff;">{{ .Site.Params.lab_short }}</span>
+            <span class="brand-sub" style="color:rgba(255,255,255,0.68);">{{ .Site.Params.institution }}</span>
+          </div>
+        </div>
+        <p style="font-size:0.9rem; max-width:340px; margin-bottom:14px;">
+          <strong>{{ .Site.Params.lab_full }}</strong> — {{ .Site.Params.tagline }}.
+        </p>
+        <p style="font-size:0.85rem; color:rgba(255,255,255,0.65); margin:0;">
+          {{ .Site.Params.colleges }}<br>
+          {{ .Site.Params.address }}
+        </p>
+      </div>
+
+      <div>
+        <h4>Research Hub</h4>
+        <ul class="footer-links">
+          <li><a href="{{ "/research-themes/" | relURL }}">Research Themes (a–i)</a></li>
+          <li><a href="{{ "/publication/" | relURL }}">Publications</a></li>
+          <li><a href="{{ "/presentations/" | relURL }}">Conference Presentations</a></li>
+          <li><a href="{{ "/policy-briefs/" | relURL }}">Policy Briefs</a></li>
+          <li><a href="{{ "/works-in-progress/" | relURL }}">Works in Progress</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Data &amp; Resources</h4>
+        <ul class="footer-links">
+          <li><a href="{{ "/resources/datasets/" | relURL }}">Curated Data Sources</a></li>
+          <li><a href="{{ "/data-code/" | relURL }}">Data &amp; Code</a></li>
+          <li><a href="{{ "/resources/tutorials/" | relURL }}">Tutorials</a></li>
+          <li><a href="{{ "/news/" | relURL }}">News &amp; Media</a></li>
+          <li><a href="{{ "/event/" | relURL }}">Talks &amp; Events</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Connect</h4>
+        <ul class="footer-links">
+          <li><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></li>
+          <li><a href="{{ .Site.Params.github }}" target="_blank" rel="noopener">GitHub (issues-osu)</a></li>
+          <li><a href="{{ .Site.Params.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="{{ .Site.Params.bluesky }}" target="_blank" rel="noopener">Bluesky</a></li>
+          <li><a href="{{ .Site.Params.twitter }}" target="_blank" rel="noopener">X (Twitter)</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© {{ now.Year }} ISSUES Lab — Investigating Spatial Structures in Urban Environments. The Ohio State University.</span>
+      <span>Colleges of Social Work &amp; Public Health</span>
+    </div>
+  </div>
+</footer>

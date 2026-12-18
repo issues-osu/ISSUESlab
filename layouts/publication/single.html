@@ -1,0 +1,52 @@
+{{ define "main" }}
+<section class="page-banner">
+  <div class="container">
+    <div class="breadcrumb"><a href="{{ "/" | relURL }}">Home</a> / <a href="{{ "/publication/" | relURL }}">Publications</a></div>
+    <div class="meta-row" style="margin-bottom:12px;">
+      <span class="pill">{{ .Date.Format "2006" }}</span>
+      {{ with .Params.publication }}<span style="color:#FFD6DE; font-weight:600;">{{ . | markdownify }}</span>{{ end }}
+    </div>
+    <h1>{{ .Title }}</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="prose">
+      {{ with .Params.authors }}
+        <p style="font-size:1rem; margin-bottom:18px;">
+          <strong>Authors:</strong>
+          {{ range $i, $a := . }}{{ if gt $i 0 }}, {{ end }}{{- $ap := site.GetPage (printf "/authors/%s" $a) -}}{{ if $ap }}<a href="{{ $ap.RelPermalink }}">{{ $ap.Title }}</a>{{ else }}{{ $a }}{{ end }}{{ end }}
+        </p>
+      {{ end }}
+
+      <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:28px;">
+        {{ with .Params.doi }}<a href="https://doi.org/{{ . }}" target="_blank" rel="noopener" class="btn btn-primary">View Publisher / DOI →</a>{{ end }}
+        {{ with .Params.url_pdf }}<a href="{{ . }}" target="_blank" rel="noopener" class="btn btn-outline">Download PDF</a>{{ end }}
+        {{ with .Params.url_code }}<a href="{{ . }}" target="_blank" rel="noopener" class="btn btn-outline">Code Repository</a>{{ end }}
+      </div>
+
+      {{ with .Params.abstract }}
+        <div class="scope-box">
+          <span class="eyebrow" style="margin-bottom:6px;">Abstract</span>
+          <p style="margin:0;">{{ . }}</p>
+        </div>
+      {{ end }}
+
+      {{ .Content }}
+
+      {{ with .Params.tags }}
+        {{ if reflect.IsSlice . }}
+        <div class="focus-pills" style="margin-top:28px;">
+          {{ range . }}<span class="focus-pill">{{ . }}</span>{{ end }}
+        </div>
+        {{ end }}
+      {{ end }}
+    </div>
+
+    <div style="margin-top:36px;">
+      <a href="{{ "/publication/" | relURL }}" class="btn btn-outline">← Back to Publications</a>
+    </div>
+  </div>
+</section>
+{{ end }}

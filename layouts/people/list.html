@@ -1,0 +1,63 @@
+{{ define "main" }}
+<section class="page-banner">
+  <div class="container">
+    <div class="breadcrumb"><a href="{{ "/" | relURL }}">Home</a> / People</div>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p>{{ . }}</p>{{ end }}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {{- $allAuthors := slice -}}
+    {{- range .Site.Sections -}}
+      {{- if eq .Section "authors" -}}
+        {{- $allAuthors = .Sections -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{- $groups := slice "Faculty" "Graduate Students" "Undergraduates" "Lab Members" "Alumni" -}}
+    {{ range $g := $groups }}
+      {{- $matched := slice -}}
+      {{- range $allAuthors.ByWeight -}}
+        {{- $ug := .Params.user_groups -}}
+        {{- if and $ug (in $ug $g) -}}
+          {{- $matched = $matched | append . -}}
+        {{- end -}}
+      {{- end -}}
+
+      {{ if gt (len $matched) 0 }}
+        <div style="margin-bottom:54px;">
+          <h2 class="section-title" style="font-size:1.65rem; padding-bottom:10px; border-bottom:2px solid var(--gray-200); margin-bottom:24px;">{{ $g }}</h2>
+          <div class="team-grid">
+            {{ range $matched }}
+              {{ partial "member-card.html" (dict "author" .) }}
+            {{ end }}
+          </div>
+        </div>
+      {{ end }}
+    {{ end }}
+
+    {{- /* Catch any authors without a matching user_group */ -}}
+    {{- $other := slice -}}
+    {{- range $allAuthors.ByWeight -}}
+      {{- $ug := .Params.user_groups -}}
+      {{- $found := false -}}
+      {{- range $g := $groups -}}
+        {{- if and $ug (in $ug $g) -}}{{- $found = true -}}{{- end -}}
+      {{- end -}}
+      {{- if not $found -}}{{- $other = $other | append . -}}{{- end -}}
+    {{- end -}}
+    {{ if gt (len $other) 0 }}
+      <div style="margin-bottom:40px;">
+        <h2 class="section-title" style="font-size:1.65rem; padding-bottom:10px; border-bottom:2px solid var(--gray-200); margin-bottom:24px;">Associates &amp; Affiliates</h2>
+        <div class="team-grid">
+          {{ range $other }}
+            {{ partial "member-card.html" (dict "author" .) }}
+          {{ end }}
+        </div>
+      </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,280 @@
+{{ define "main" }}
+
+<!-- 1. HERO SECTION (UBDC-Style Editorial Banner in OSU Scarlet & Gray) -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="hero-badge">The Ohio State University • Research &amp; Mentoring Lab</span>
+      <h1>Investigating Spatial Structures in Urban Environments</h1>
+      <p class="hero-lead">
+        Translating structural inequality into social and legal policy. We apply spatial statistics, geospatial AI (GeoAI), causal inference, and machine learning to understand how neighborhood environments shape health, safety, and well-being.
+      </p>
+      <div class="hero-actions">
+        <a href="{{ "/research-themes/" | relURL }}" class="btn btn-primary">Explore Research Themes →</a>
+        <a href="{{ "/resources/datasets/" | relURL }}" class="btn btn-outline-light">Discover Data Sources</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <img src="{{ "media/issues_banner_new.png" | relURL }}" alt="ISSUES Lab — Investigating Spatial Structures in Urban Environments">
+      <div class="hero-visual-caption">
+        <span>Colleges of Social Work &amp; Public Health</span>
+        <a href="{{ "/about/" | relURL }}" style="color:#FFD6DE; font-weight:700;">About the Lab →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. WHAT WE DO — 4-PILLAR SECTION -->
+<section class="section">
+  <div class="container">
+    <div class="section-header-center">
+      <span class="eyebrow">Our Mission</span>
+      <h2 class="section-title">What we do</h2>
+      <p class="section-lead">Grounded in our 4Cs philosophy—Culture, Community, Collaboration, and Communication—we bridge urban data science and social justice.</p>
+    </div>
+
+    <div class="pillars-grid">
+      <div class="pillar-card">
+        <div class="pillar-icon">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </div>
+        <h3>Investigate</h3>
+        <p>Integrate administrative, environmental, satellite, and health datasets using Bayesian spatial modeling, GeoAI, and causal inference.</p>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-icon">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+        </div>
+        <h3>Translate</h3>
+        <p>Convert complex spatial evidence into actionable policy briefs, legal testimony, and public health interventions that advance equity.</p>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-icon">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3>Collaborate</h3>
+        <p>Partner with community organizations, public defenders, policymakers, and interdisciplinary researchers across Ohio and beyond.</p>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-icon">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </div>
+        <h3>Mentor</h3>
+        <p>Train a diverse community of undergraduate, graduate, and doctoral scholar-activists in open, reproducible spatial data science.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. RESEARCH HUB (RESEARCH THEMES a-i) -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">Research Hub</span>
+        <h2 class="section-title">A Research Hub for Understanding &amp; Shaping Communities</h2>
+        <p class="section-lead">Explore our seven substantive working groups (a–g) and three cross-cutting methodological tracks (a–g, h, i).</p>
+      </div>
+      <a href="{{ "/research-themes/" | relURL }}" class="link-arrow">View all 10 groups →</a>
+    </div>
+
+    {{- $themes := where .Site.RegularPages "Section" "research-themes" -}}
+    <div class="themes-grid">
+      {{ range $themes.ByWeight }}
+        {{ partial "theme-card.html" . }}
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- 4. LATEST NEWS FROM THE LAB -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">News &amp; Media</span>
+        <h2 class="section-title">Latest News from the Lab</h2>
+        <p class="section-lead">Recent publications, conference presentations, fellowships, awards, and media coverage.</p>
+      </div>
+      <a href="{{ "/news/" | relURL }}" class="link-arrow">All news &amp; updates →</a>
+    </div>
+
+    {{- $news := first 3 (where .Site.RegularPages "Section" "news").ByDate.Reverse -}}
+    <div class="cards-grid-3">
+      {{ range $news }}
+        {{- $img := .Resources.GetMatch "featured*" -}}
+        <article class="editorial-card">
+          {{ if $img }}
+            <a href="{{ .RelPermalink }}"><img src="{{ $img.RelPermalink }}" alt="{{ .Title }}" class="editorial-card-img" loading="lazy"></a>
+          {{ else }}
+            <a href="{{ .RelPermalink }}"><div class="editorial-card-placeholder">ISSUES Lab News</div></a>
+          {{ end }}
+          <div class="editorial-card-body">
+            <div class="meta-row">
+              <span class="pill">{{ .Date.Format "Jan 2, 2006" }}</span>
+              {{ with .Params.tags }}<span class="pill pill-gray">{{ index . 0 }}</span>{{ end }}
+            </div>
+            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+            <p>{{ with .Params.summary }}{{ . | truncate 150 }}{{ else }}{{ .Summary | plainify | truncate 150 }}{{ end }}</p>
+            <a href="{{ .RelPermalink }}" class="link-arrow" style="font-size:0.88rem;">Read story →</a>
+          </div>
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- 5. IMPACT BAND (OHIO STATE SCARLET) -->
+<section class="impact-band">
+  <div class="container">
+    <h2 class="section-title">Delivering Research Excellence &amp; Real-World Impact</h2>
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-number">10</div>
+        <div class="stat-label">Substantive &amp; Methodological Research Groups</div>
+      </div>
+      <div class="stat-item">
+        {{- $authorCount := len (where .Site.Pages "Section" "authors") -}}
+        <div class="stat-number">{{ sub $authorCount 1 }}</div>
+        <div class="stat-label">Multidisciplinary Lab Scholars &amp; Affiliates</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">50+</div>
+        <div class="stat-label">Curated Spatial, Health &amp; Social Datasets</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">2</div>
+        <div class="stat-label">OSU Partner Colleges: Social Work &amp; Public Health</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. FEATURED PUBLICATIONS -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">Scholarship</span>
+        <h2 class="section-title">Featured Publications</h2>
+        <p class="section-lead">Peer-reviewed studies applying spatial epidemiology, machine learning, and multilevel modeling.</p>
+      </div>
+      <a href="{{ "/publication/" | relURL }}" class="link-arrow">View all publications →</a>
+    </div>
+
+    {{- $pubs := first 4 (where (where .Site.RegularPages "Section" "publication") ".Params.featured" true).ByDate.Reverse -}}
+    <div class="cards-grid-2">
+      {{ range $pubs }}
+        <article class="pub-row">
+          <div class="meta-row">
+            <span class="pill">{{ .Date.Format "2006" }}</span>
+            {{ with .Params.publication }}<span style="font-weight:600; color:var(--gray-700);">{{ . | markdownify }}</span>{{ end }}
+          </div>
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          <p style="font-size:0.9rem; color:var(--gray-600); margin-bottom:14px;">{{ with .Params.summary }}{{ . | truncate 180 }}{{ else }}{{ .Summary | plainify | truncate 180 }}{{ end }}</p>
+          <a href="{{ .RelPermalink }}" class="link-arrow" style="font-size:0.88rem;">View publication →</a>
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- 7. EXPLORE OUR DATA & TRAINING RESOURCES (UBDC DATA SERVICE STYLE) -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">Open Science &amp; Training</span>
+        <h2 class="section-title">Explore our Data Catalogue &amp; Learning Resources</h2>
+        <p class="section-lead">Freely accessible data directories, reproducible code repositories, and hands-on tutorials for researchers and students.</p>
+      </div>
+    </div>
+
+    <div class="resource-split">
+      <div class="resource-box">
+        <span class="pill" style="align-self:flex-start; margin-bottom:14px;">Data Catalogue</span>
+        <h3>Curated Data Sources</h3>
+        <p>Comprehensive directory of public health, environmental justice, housing, built environment, satellite, and education datasets beyond the Census.</p>
+        <a href="{{ "/resources/datasets/" | relURL }}" class="link-arrow">Browse Data Sources →</a>
+      </div>
+
+      <div class="resource-box">
+        <span class="pill" style="align-self:flex-start; margin-bottom:14px;">Reproducible Science</span>
+        <h3>Data &amp; Code Repositories</h3>
+        <p>Open-source R and Python scripts, spatial modeling pipelines, and replication packages accompanying ISSUES Lab manuscripts and briefs.</p>
+        <a href="{{ "/data-code/" | relURL }}" class="link-arrow">Explore Data &amp; Code →</a>
+      </div>
+
+      <div class="resource-box">
+        <span class="pill" style="align-self:flex-start; margin-bottom:14px;">Capacity Building</span>
+        <h3>Tutorials &amp; Guides</h3>
+        <p>Step-by-step spatial analysis, GIS, legal caselaw analysis, and statistical modeling tutorials created for our lab and broader community.</p>
+        <a href="{{ "/resources/tutorials/" | relURL }}" class="link-arrow">View Tutorials →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. RECENT & UPCOMING TALKS -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">Conferences &amp; Seminars</span>
+        <h2 class="section-title">Recent &amp; Upcoming Talks</h2>
+        <p class="section-lead">Presentations at APHA, AERA, APA, SDSS, and invited university seminars.</p>
+      </div>
+      <a href="{{ "/event/" | relURL }}" class="link-arrow">All talks &amp; events →</a>
+    </div>
+
+    {{- $events := first 3 (where .Site.RegularPages "Section" "event").ByDate.Reverse -}}
+    <div class="cards-grid-3">
+      {{ range $events }}
+        <article class="editorial-card">
+          <div class="editorial-card-body">
+            <div class="meta-row">
+              <span class="pill">{{ .Date.Format "Jan 2, 2006" }}</span>
+              {{ with .Params.location }}<span class="pill pill-gray">{{ . }}</span>{{ end }}
+            </div>
+            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+            {{ with .Params.event }}<p style="font-weight:600; color:var(--gray-700); margin-bottom:8px; flex:0;">{{ . }}</p>{{ end }}
+            <p>{{ with .Params.summary }}{{ . | truncate 135 }}{{ end }}</p>
+            <a href="{{ .RelPermalink }}" class="link-arrow" style="font-size:0.88rem;">Event details →</a>
+          </div>
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- 9. MEET OUR TEAM -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">Our Community</span>
+        <h2 class="section-title">Meet our team</h2>
+        <p class="section-lead">Faculty, doctoral candidates, graduate researchers, and undergraduates united by a shared commitment to social justice.</p>
+      </div>
+      <a href="{{ "/people/" | relURL }}" class="link-arrow">Meet the full team →</a>
+    </div>
+
+    {{- $allAuthors := slice -}}
+    {{- range .Site.Sections -}}
+      {{- if eq .Section "authors" -}}
+        {{- $allAuthors = .Sections -}}
+      {{- end -}}
+    {{- end -}}
+    <div class="team-grid">
+      {{ range first 8 ($allAuthors.ByWeight) }}
+        {{ partial "member-card.html" (dict "author" .) }}
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+{{ end }}

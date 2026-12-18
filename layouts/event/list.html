@@ -1,0 +1,30 @@
+{{ define "main" }}
+<section class="page-banner">
+  <div class="container">
+    <div class="breadcrumb"><a href="{{ "/" | relURL }}">Home</a> / Talks &amp; Events</div>
+    <h1>{{ .Title | default "Talks & Events" }}</h1>
+    <p>Conference presentations, invited lectures, seminars, and workshops by ISSUES Lab members.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cards-grid-3">
+      {{ range .Pages.ByDate.Reverse }}
+        <article class="editorial-card">
+          <div class="editorial-card-body">
+            <div class="meta-row">
+              <span class="pill">{{ .Date.Format "Jan 2, 2006" }}</span>
+              {{ with .Params.location }}<span class="pill pill-gray">{{ . }}</span>{{ end }}
+            </div>
+            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+            {{ with .Params.event }}<p style="font-weight:600; color:var(--gray-700); margin-bottom:8px; flex:0;">{{ . }}</p>{{ end }}
+            <p>{{ with .Params.summary }}{{ . | truncate 150 }}{{ end }}</p>
+            <a href="{{ .RelPermalink }}" class="link-arrow" style="font-size:0.88rem;">Event details →</a>
+          </div>
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,2 @@
+{{- $slug := .Get 0 -}}
+{{- with site.GetPage (printf "/authors/%s" $slug) -}}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{- else -}}{{ $slug }}{{- end -}}

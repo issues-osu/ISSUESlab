@@ -1,0 +1,134 @@
+{{ define "main" }}
+{{- if not .File -}}
+<section class="page-banner">
+  <div class="container">
+    <div class="breadcrumb"><a href="{{ "/" | relURL }}">Home</a> / People</div>
+    <h1>People</h1>
+    <p>Meet the ISSUES Lab researchers and affiliates.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="team-grid">
+      {{ range .Sections.ByWeight }}
+        {{ partial "member-card.html" (dict "author" .) }}
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{- else -}}
+{{- $slug := path.Base (path.Dir .File.Path) -}}
+{{- $avatar := .Resources.GetMatch "avatar*" -}}
+{{- $initials := "" -}}
+{{- range (split (replace .Title "Dr. " "") " ") -}}
+  {{- if gt (len .) 0 -}}{{- $initials = printf "%s%s" $initials (substr . 0 1) -}}{{- end -}}
+{{- end -}}
+{{- if gt (len $initials) 2 -}}{{- $initials = substr $initials 0 2 -}}{{- end -}}
+
+<section class="page-banner">
+  <div class="container">
+    <div class="breadcrumb"><a href="{{ "/" | relURL }}">Home</a> / <a href="{{ "/people/" | relURL }}">People</a> / {{ .Title }}</div>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.role }}<p>{{ . }}</p>{{ end }}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container profile-layout">
+    <aside class="profile-sidebar">
+      {{ if $avatar }}
+        <img src="{{ $avatar.RelPermalink }}" alt="{{ .Title }}" class="member-avatar">
+      {{ else }}
+        <div class="member-avatar-initials">{{ $initials | upper }}</div>
+      {{ end }}
+      <h2 style="font-size:1.25rem; margin-bottom:6px;">{{ .Title }}</h2>
+      {{ with .Params.role }}<p style="font-size:0.9rem; color:var(--scarlet); font-weight:700; margin-bottom:12px;">{{ . }}</p>{{ end }}
+
+      {{ range .Params.organizations }}
+        <p style="font-size:0.86rem; color:var(--gray-600); margin-bottom:12px;">{{ .name }}</p>
+      {{ end }}
+
+      {{ with .Params.email }}
+        <p style="font-size:0.85rem; margin-bottom:12px;"><a href="mailto:{{ . }}">{{ . }}</a></p>
+      {{ end }}
+
+      {{ with .Params.social }}
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-top:14px;">
+          {{ range . }}
+            <a href="{{ .link }}" target="_blank" rel="noopener" class="pill pill-gray">{{ .icon | title }}</a>
+          {{ end }}
+        </div>
+      {{ end }}
+    </aside>
+
+    <div>
+      {{ with .Content }}
+        <div class="prose" style="margin-bottom:32px;">{{ . }}</div>
+      {{ else }}
+        {{ with .Params.bio }}<div class="prose" style="margin-bottom:32px;"><p>{{ . }}</p></div>{{ end }}
+      {{ end }}
+
+      {{- /* Dynamically find Research Themes this member belongs to */ -}}
+      {{- $memberThemes := slice -}}
+      {{- range (where .Site.RegularPages "Section" "research-themes").ByWeight -}}
+        {{- $t := . -}}
+        {{- range .Params.members -}}
+          {{- if eq .slug $slug -}}
+            {{- $memberThemes = $memberThemes | append $t -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+
+      {{ if gt (len $memberThemes) 0 }}
+        <div style="margin-bottom:34px;">
+          <h2 style="font-size:1.35rem; margin-bottom:14px;">Research Working Groups</h2>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            {{ range $memberThemes }}
+              <a href="{{ .RelPermalink }}" class="pill" style="padding:7px 14px; font-size:0.86rem;">
+                <strong>{{ .Params.code }}.</strong> {{ .Title }}
+              </a>
+            {{ end }}
+          </div>
+        </div>
+      {{ end }}
+
+      {{ with .Params.interests }}
+        <div style="margin-bottom:34px;">
+          <h2 style="font-size:1.35rem; margin-bottom:12px;">Research Interests</h2>
+          <div class="focus-pills" style="margin:0;">
+            {{ range . }}<span class="focus-pill">{{ . }}</span>{{ end }}
+          </div>
+        </div>
+      {{ end }}
+
+      {{ with .Params.education.courses }}
+        <div style="margin-bottom:34px;">
+          <h2 style="font-size:1.35rem; margin-bottom:12px;">Education</h2>
+          <ul style="padding-left:20px; color:var(--gray-700);">
+            {{ range . }}
+              <li style="margin-bottom:6px;"><strong>{{ .course }}</strong>{{ with .institution }}, {{ . }}{{ end }}{{ with .year }} ({{ . }}){{ end }}</li>
+            {{ end }}
+          </ul>
+        </div>
+      {{ end }}
+
+      {{- /* Related Publications & News */ -}}
+      {{- $relatedPubs := where (where .Site.RegularPages "Section" "publication") ".Params.authors" "intersect" (slice $slug) -}}
+      {{ if gt (len $relatedPubs) 0 }}
+        <div style="margin-bottom:34px;">
+          <h2 style="font-size:1.35rem; margin-bottom:14px;">Selected Publications</h2>
+          <div class="pub-list">
+            {{ range $relatedPubs.ByDate.Reverse }}
+              <div class="pub-row" style="padding:16px 20px;">
+                <h3 style="font-size:1.02rem; margin-bottom:4px;"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+                <div style="font-size:0.85rem; color:var(--gray-600);">{{ .Date.Format "2006" }}{{ with .Params.publication }} • {{ . | markdownify }}{{ end }}</div>
+              </div>
+            {{ end }}
+          </div>
+        </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{- end -}}
+{{ end }}

@@ -1,0 +1,40 @@
+{{ define "main" }}
+<section class="page-banner">
+  <div class="container">
+    <div class="breadcrumb"><a href="{{ "/" | relURL }}">Home</a> / <a href="{{ "/news/" | relURL }}">News</a></div>
+    <div class="meta-row" style="margin-bottom:12px;">
+      <span class="pill">{{ .Date.Format "January 2, 2006" }}</span>
+      {{ range .Params.tags }}<span class="pill pill-gray">{{ . }}</span>{{ end }}
+    </div>
+    <h1>{{ .Title }}</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <article class="prose">
+      {{ .Content }}
+    </article>
+
+    {{ with .Params.authors }}
+      <div style="margin-top:40px; padding-top:24px; border-top:1px solid var(--gray-200); max-width:860px;">
+        <strong style="display:block; margin-bottom:10px; font-family:var(--font-display);">Featured Lab Members:</strong>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          {{ range . }}
+            {{- $a := site.GetPage (printf "/authors/%s" .) -}}
+            {{- if $a -}}
+              <a href="{{ $a.RelPermalink }}" class="pill">{{ $a.Title }}</a>
+            {{- else -}}
+              <span class="pill pill-gray">{{ . }}</span>
+            {{- end -}}
+          {{ end }}
+        </div>
+      </div>
+    {{ end }}
+
+    <div style="margin-top:36px;">
+      <a href="{{ "/news/" | relURL }}" class="btn btn-outline">← Back to all News</a>
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,36 @@
+{{ define "main" }}
+<section class="page-banner">
+  <div class="container">
+    <div class="breadcrumb"><a href="{{ "/" | relURL }}">Home</a> / {{ .Title }}</div>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p>{{ . }}</p>{{ else }}{{ with .Params.summary }}<p>{{ . }}</p>{{ end }}{{ end }}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {{ with .Content }}
+      <div class="prose prose-wide" style="margin-bottom:36px;">
+        {{ . }}
+      </div>
+    {{ end }}
+
+    {{ if gt (len .Pages) 0 }}
+      <div class="cards-grid-3">
+        {{ range .Pages.ByDate.Reverse }}
+          <article class="editorial-card">
+            <div class="editorial-card-body">
+              {{ if not .Date.IsZero }}
+                <div class="meta-row"><span class="pill">{{ .Date.Format "Jan 2, 2006" }}</span></div>
+              {{ end }}
+              <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+              <p>{{ with .Params.summary }}{{ . | truncate 150 }}{{ else }}{{ .Summary | plainify | truncate 150 }}{{ end }}</p>
+              <a href="{{ .RelPermalink }}" class="link-arrow" style="font-size:0.88rem;">Read more →</a>
+            </div>
+          </article>
+        {{ end }}
+      </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
