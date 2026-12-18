@@ -150,7 +150,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> National Center for Health Statistics (NCHS)</li>
 <li><strong>Description:</strong> Annual household survey covering health status, healthcare access, and health behaviors</li>
 <li><strong>Time Period:</strong> 1957-present</li>
-<li><strong>Access:</strong> [CDC NHIS Website](https://www.cdc.gov/nchs/nhis/index.htm)</li>
+<li><strong>Access:</strong> <a href="https://www.cdc.gov/nchs/nhis/index.htm" target="_blank" rel="noopener">CDC NHIS Website</a></li>
 <li><strong>Format:</strong> SAS, SPSS, Stata, CSV</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -162,7 +162,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Centers for Disease Control and Prevention</li>
 <li><strong>Description:</strong> Telephone survey tracking health conditions and risk behaviors</li>
 <li><strong>Time Period:</strong> 1984-present</li>
-<li><strong>Access:</strong> [BRFSS Website](https://www.cdc.gov/brfss/)</li>
+<li><strong>Access:</strong> <a href="https://www.cdc.gov/brfss/" target="_blank" rel="noopener">BRFSS Website</a></li>
 <li><strong>Format:</strong> SAS, ASCII</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -176,7 +176,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Agency for Healthcare Research and Quality (AHRQ)</li>
 <li><strong>Description:</strong> Healthcare costs, utilization, insurance coverage, and quality of care</li>
 <li><strong>Time Period:</strong> 1996-present</li>
-<li><strong>Access:</strong> [MEPS Website](https://www.meps.ahrq.gov/)</li>
+<li><strong>Access:</strong> <a href="https://www.meps.ahrq.gov/" target="_blank" rel="noopener">MEPS Website</a></li>
 <li><strong>Format:</strong> SAS, Stata, SPSS, ASCII</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -194,8 +194,8 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> U.S. Census Bureau</li>
 <li><strong>Description:</strong> Population, housing, economic, and geographic data</li>
 <li><strong>Time Period:</strong> Varies by dataset</li>
-<li><strong>Access:</strong> [data.census.gov](https://data.census.gov/)</li>
-<li><strong>API:</strong> Available via [Census API](https://www.census.gov/data/developers.html)</li>
+<li><strong>Access:</strong> <a href="https://data.census.gov/" target="_blank" rel="noopener">data.census.gov</a></li>
+<li><strong>API:</strong> Available via <a href="https://www.census.gov/data/developers.html" target="_blank" rel="noopener">Census API</a></li>
 <li><strong>Format:</strong> Multiple formats available</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -207,7 +207,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> U.S. Census Bureau</li>
 <li><strong>Description:</strong> Detailed demographic and socioeconomic characteristics</li>
 <li><strong>Time Period:</strong> 2005-present (annual); 2000-2004 (test phase)</li>
-<li><strong>Access:</strong> [ACS Data Portal](https://www.census.gov/programs-surveys/acs/data.html)</li>
+<li><strong>Access:</strong> <a href="https://www.census.gov/programs-surveys/acs/data.html" target="_blank" rel="noopener">ACS Data Portal</a></li>
 <li><strong>Format:</strong> CSV, API</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -221,7 +221,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> NORC at the University of Chicago</li>
 <li><strong>Description:</strong> Attitudes, behaviors, and attributes of U.S. residents</li>
 <li><strong>Time Period:</strong> 1972-present</li>
-<li><strong>Access:</strong> [GSS Data Explorer](https://gssdataexplorer.norc.org/)</li>
+<li><strong>Access:</strong> <a href="https://gssdataexplorer.norc.org/" target="_blank" rel="noopener">GSS Data Explorer</a></li>
 <li><strong>Format:</strong> Stata, SPSS, SAS, R, Excel</li>
 <li><strong>License:</strong> Free for research/educational use</li>
 </ul></div>
@@ -237,7 +237,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> U.S. Department of Education</li>
 <li><strong>Description:</strong> Various education datasets including NAEP, CCD, IPEDS</li>
 <li><strong>Time Period:</strong> Varies by survey</li>
-<li><strong>Access:</strong> [NCES Website](https://nces.ed.gov/)</li>
+<li><strong>Access:</strong> <a href="https://nces.ed.gov/" target="_blank" rel="noopener">NCES Website</a></li>
 <li><strong>Format:</strong> Multiple formats</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -249,7 +249,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> NCES</li>
 <li><strong>Description:</strong> College enrollment, graduation rates, faculty, finances</li>
 <li><strong>Time Period:</strong> 1980-present</li>
-<li><strong>Access:</strong> [IPEDS Data Center](https://nces.ed.gov/ipeds/datacenter/)</li>
+<li><strong>Access:</strong> <a href="https://nces.ed.gov/ipeds/datacenter/" target="_blank" rel="noopener">IPEDS Data Center</a></li>
 <li><strong>Format:</strong> CSV, Access, Excel</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -286,7 +286,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> National Center for Education Statistics</li>
 <li><strong>Description:</strong> School- and district-level demographic and socioeconomic characteristics</li>
 <li><strong>Time Period:</strong> Varies</li>
-<li><strong>Access:</strong> [EDGE Program](https://nces.ed.gov/programs/edge/)</li>
+<li><strong>Access:</strong> <a href="https://nces.ed.gov/programs/edge/" target="_blank" rel="noopener">EDGE Program</a></li>
 <li><strong>Format:</strong> Shapefiles, CSV</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -298,7 +298,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> University of Michigan Institute for Social Research (via ICPSR)</li>
 <li><strong>Description:</strong> Annual survey of 8th, 10th, and 12th grade students on substance use, attitudes, and behaviors</li>
 <li><strong>Time Period:</strong> 1975-present</li>
-<li><strong>Access:</strong> [ICPSR MTF Studies](https://www.icpsr.umich.edu/web/ICPSR/series/35)</li>
+<li><strong>Access:</strong> <a href="https://www.icpsr.umich.edu/web/ICPSR/series/35" target="_blank" rel="noopener">ICPSR MTF Studies</a></li>
 <li><strong>Format:</strong> SAS, SPSS, Stata, R, delimited</li>
 <li><strong>License:</strong> Registration required</li>
 </ul></div>
@@ -316,7 +316,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Gun Violence Archive</li>
 <li><strong>Description:</strong> Comprehensive database of gun violence incidents in the United States</li>
 <li><strong>Time Period:</strong> 2013-present</li>
-<li><strong>Access:</strong> [Gun Violence Archive](https://www.gunviolencearchive.org/)</li>
+<li><strong>Access:</strong> <a href="https://www.gunviolencearchive.org/" target="_blank" rel="noopener">Gun Violence Archive</a></li>
 <li><strong>Format:</strong> Online database, CSV (by request)</li>
 <li><strong>License:</strong> Varies</li>
 </ul></div>
@@ -328,7 +328,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Centers for Disease Control and Prevention</li>
 <li><strong>Description:</strong> State-based surveillance system providing detailed information on violent deaths including homicides, suicides, and firearm-related deaths</li>
 <li><strong>Time Period:</strong> 2003-present</li>
-<li><strong>Access:</strong> [NVDRS Website](https://www.cdc.gov/violenceprevention/datasources/nvdrs/index.html)</li>
+<li><strong>Access:</strong> <a href="https://www.cdc.gov/violenceprevention/datasources/nvdrs/index.html" target="_blank" rel="noopener">NVDRS Website</a></li>
 <li><strong>Format:</strong> Restricted-use data files available through application</li>
 <li><strong>License:</strong> Restricted access</li>
 </ul></div>
@@ -340,7 +340,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Centers for Disease Control and Prevention</li>
 <li><strong>Description:</strong> Surveillance data on fatal and nonfatal firearm injuries</li>
 <li><strong>Time Period:</strong> Varies</li>
-<li><strong>Access:</strong> [CDC WISQARS](https://www.cdc.gov/injury/wisqars/)</li>
+<li><strong>Access:</strong> <a href="https://www.cdc.gov/injury/wisqars/" target="_blank" rel="noopener">CDC WISQARS</a></li>
 <li><strong>Format:</strong> Online query system</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -352,7 +352,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Mother Jones</li>
 <li><strong>Description:</strong> Database of mass shootings in the United States</li>
 <li><strong>Time Period:</strong> 1982-present</li>
-<li><strong>Access:</strong> [Mother Jones Database](https://www.motherjones.com/politics/2012/12/mass-shootings-mother-jones-full-data/)</li>
+<li><strong>Access:</strong> <a href="https://www.motherjones.com/politics/2012/12/mass-shootings-mother-jones-full-data/" target="_blank" rel="noopener">Mother Jones Database</a></li>
 <li><strong>Format:</strong> Excel, Google Sheets</li>
 <li><strong>License:</strong> Varies</li>
 </ul></div>
@@ -364,7 +364,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> The Violence Project</li>
 <li><strong>Description:</strong> Comprehensive database of mass shooters including demographic, psychological, and incident characteristics</li>
 <li><strong>Time Period:</strong> 1966-present</li>
-<li><strong>Access:</strong> [The Violence Project](https://www.theviolenceproject.org/)</li>
+<li><strong>Access:</strong> <a href="https://www.theviolenceproject.org/" target="_blank" rel="noopener">The Violence Project</a></li>
 <li><strong>Format:</strong> Online database</li>
 <li><strong>License:</strong> Available for research use</li>
 </ul></div>
@@ -376,7 +376,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> K-12 School Shooting Database</li>
 <li><strong>Description:</strong> Comprehensive data on school shooting incidents</li>
 <li><strong>Time Period:</strong> 1970-present</li>
-<li><strong>Access:</strong> [K-12 SSDB](https://k12ssdb.org/)</li>
+<li><strong>Access:</strong> <a href="https://k12ssdb.org/" target="_blank" rel="noopener">K-12 SSDB</a></li>
 <li><strong>Format:</strong> Excel, CSV</li>
 <li><strong>License:</strong> Free for research use</li>
 </ul></div>
@@ -388,7 +388,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> National Center for Education Statistics</li>
 <li><strong>Description:</strong> Data on violent deaths and shootings at schools</li>
 <li><strong>Time Period:</strong> Varies</li>
-<li><strong>Access:</strong> [NCES Indicators](https://nces.ed.gov/)</li>
+<li><strong>Access:</strong> <a href="https://nces.ed.gov/" target="_blank" rel="noopener">NCES Indicators</a></li>
 <li><strong>Format:</strong> Excel, PDF</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -400,7 +400,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> National Center for Education Statistics</li>
 <li><strong>Description:</strong> Geographic data on school campuses and facilities</li>
 <li><strong>Time Period:</strong> Varies</li>
-<li><strong>Access:</strong> [NCES School Locations](https://nces.ed.gov/programs/edge/Geographic/SchoolLocations)</li>
+<li><strong>Access:</strong> <a href="https://nces.ed.gov/programs/edge/Geographic/SchoolLocations" target="_blank" rel="noopener">NCES School Locations</a></li>
 <li><strong>Format:</strong> Shapefiles, CSV</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -412,7 +412,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Los Angeles Times</li>
 <li><strong>Description:</strong> Database of homicides in Los Angeles County</li>
 <li><strong>Time Period:</strong> 2000-present</li>
-<li><strong>Access:</strong> [LA Times Homicide Report](https://homicide.latimes.com/)</li>
+<li><strong>Access:</strong> <a href="https://homicide.latimes.com/" target="_blank" rel="noopener">LA Times Homicide Report</a></li>
 <li><strong>Format:</strong> Interactive database</li>
 <li><strong>License:</strong> Varies</li>
 </ul></div>
@@ -424,7 +424,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> City of Chicago Data Portal</li>
 <li><strong>Description:</strong> Acoustic gunshot detection data from ShotSpotter sensors</li>
 <li><strong>Time Period:</strong> Varies</li>
-<li><strong>Access:</strong> [Chicago Data Portal](https://data.cityofchicago.org/)</li>
+<li><strong>Access:</strong> <a href="https://data.cityofchicago.org/" target="_blank" rel="noopener">Chicago Data Portal</a></li>
 <li><strong>Format:</strong> CSV, JSON, API</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -448,7 +448,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Pennsylvania Department of Human Services</li>
 <li><strong>Description:</strong> Reports on child fatalities including abuse and neglect-related deaths</li>
 <li><strong>Time Period:</strong> Annual reports</li>
-<li><strong>Access:</strong> [PA DHS Website](https://www.dhs.pa.gov/)</li>
+<li><strong>Access:</strong> <a href="https://www.dhs.pa.gov/" target="_blank" rel="noopener">PA DHS Website</a></li>
 <li><strong>Format:</strong> PDF reports</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -462,7 +462,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Federal Bureau of Investigation</li>
 <li><strong>Description:</strong> Crime statistics from law enforcement agencies</li>
 <li><strong>Time Period:</strong> 1930-present</li>
-<li><strong>Access:</strong> [FBI Crime Data Explorer](https://cde.ucr.cjis.gov/)</li>
+<li><strong>Access:</strong> <a href="https://cde.ucr.cjis.gov/" target="_blank" rel="noopener">FBI Crime Data Explorer</a></li>
 <li><strong>Format:</strong> CSV, Excel, API</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -474,7 +474,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Bureau of Justice Statistics</li>
 <li><strong>Description:</strong> Victimization experiences, characteristics, and reporting</li>
 <li><strong>Time Period:</strong> 1972-present</li>
-<li><strong>Access:</strong> [NCVS Data](https://www.bjs.gov/index.cfm?ty=dcdetail&iid=245)</li>
+<li><strong>Access:</strong> <a href="https://www.bjs.gov/index.cfm?ty=dcdetail&iid=245" target="_blank" rel="noopener">NCVS Data</a></li>
 <li><strong>Format:</strong> SAS, SPSS, Stata, ASCII</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -486,7 +486,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Texas Department of Criminal Justice</li>
 <li><strong>Description:</strong> Information on executed offenders including demographics, offense details, and execution dates</li>
 <li><strong>Time Period:</strong> Historical executions</li>
-<li><strong>Access:</strong> [TDCJ Death Row Data](https://www.tdcj.texas.gov/death_row/dr_executed_offenders.html)</li>
+<li><strong>Access:</strong> <a href="https://www.tdcj.texas.gov/death_row/dr_executed_offenders.html" target="_blank" rel="noopener">TDCJ Death Row Data</a></li>
 <li><strong>Format:</strong> HTML tables</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -498,7 +498,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Philadelphia City Controller's Office (Christy Brady, CPA)</li>
 <li><strong>Description:</strong> Interactive mapping of gun violence incidents across Philadelphia</li>
 <li><strong>Time Period:</strong> 2015-present</li>
-<li><strong>Access:</strong> [Gun Violence Map](https://controller.phila.gov/philadelphia-reports/mapping-gun-violence/)</li>
+<li><strong>Access:</strong> <a href="https://controller.phila.gov/philadelphia-reports/mapping-gun-violence/" target="_blank" rel="noopener">Gun Violence Map</a></li>
 <li><strong>Format:</strong> Interactive web map</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -510,7 +510,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Everytown Research & Policy</li>
 <li><strong>Description:</strong> Gun violence data, research, and policy analysis</li>
 <li><strong>Time Period:</strong> Varies by dataset</li>
-<li><strong>Access:</strong> [Everytown Research](https://everytownresearch.org/)</li>
+<li><strong>Access:</strong> <a href="https://everytownresearch.org/" target="_blank" rel="noopener">Everytown Research</a></li>
 <li><strong>Format:</strong> Reports, datasets, interactive tools</li>
 <li><strong>License:</strong> Varies</li>
 </ul></div>
@@ -526,8 +526,8 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> U.S. Department of Labor</li>
 <li><strong>Description:</strong> Employment, wages, inflation, productivity data</li>
 <li><strong>Time Period:</strong> Varies by series</li>
-<li><strong>Access:</strong> [BLS Data Tools](https://www.bls.gov/data/)</li>
-<li><strong>API:</strong> [BLS API](https://www.bls.gov/developers/)</li>
+<li><strong>Access:</strong> <a href="https://www.bls.gov/data/" target="_blank" rel="noopener">BLS Data Tools</a></li>
+<li><strong>API:</strong> <a href="https://www.bls.gov/developers/" target="_blank" rel="noopener">BLS API</a></li>
 <li><strong>Format:</strong> Excel, CSV, JSON, PDF</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -539,7 +539,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> University of Michigan</li>
 <li><strong>Description:</strong> Longitudinal household survey tracking economic and social behavior</li>
 <li><strong>Time Period:</strong> 1968-present</li>
-<li><strong>Access:</strong> [PSID Website](https://psidonline.isr.umich.edu/)</li>
+<li><strong>Access:</strong> <a href="https://psidonline.isr.umich.edu/" target="_blank" rel="noopener">PSID Website</a></li>
 <li><strong>Format:</strong> Stata, SAS, SPSS, ASCII</li>
 <li><strong>License:</strong> Free registration required</li>
 </ul></div>
@@ -551,7 +551,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> U.S. Census Bureau</li>
 <li><strong>Description:</strong> Job counts by census block, worker characteristics, and employment flows</li>
 <li><strong>Time Period:</strong> 2002-present</li>
-<li><strong>Access:</strong> [LEHD LODES](https://lehd.ces.census.gov/data/)</li>
+<li><strong>Access:</strong> <a href="https://lehd.ces.census.gov/data/" target="_blank" rel="noopener">LEHD LODES</a></li>
 <li><strong>Format:</strong> CSV</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -567,7 +567,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> The World Bank</li>
 <li><strong>Description:</strong> International development data covering 200+ countries</li>
 <li><strong>Time Period:</strong> Varies by indicator</li>
-<li><strong>Access:</strong> [World Bank Data](https://data.worldbank.org/)</li>
+<li><strong>Access:</strong> <a href="https://data.worldbank.org/" target="_blank" rel="noopener">World Bank Data</a></li>
 <li><strong>API:</strong> Available</li>
 <li><strong>Format:</strong> CSV, Excel, XML, JSON</li>
 <li><strong>License:</strong> Creative Commons Attribution 4.0</li>
@@ -580,7 +580,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Organisation for Economic Co-operation and Development</li>
 <li><strong>Description:</strong> Economic and social statistics for member countries</li>
 <li><strong>Time Period:</strong> Varies</li>
-<li><strong>Access:</strong> [OECD.Stat](https://stats.oecd.org/)</li>
+<li><strong>Access:</strong> <a href="https://stats.oecd.org/" target="_blank" rel="noopener">OECD.Stat</a></li>
 <li><strong>Format:</strong> CSV, Excel, SDMX</li>
 <li><strong>License:</strong> Varies by dataset</li>
 </ul></div>
@@ -598,7 +598,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> U.S. Environmental Protection Agency</li>
 <li><strong>Description:</strong> Air quality, water quality, emissions, toxic releases</li>
 <li><strong>Time Period:</strong> Varies</li>
-<li><strong>Access:</strong> [EPA Data](https://edg.epa.gov/)</li>
+<li><strong>Access:</strong> <a href="https://edg.epa.gov/" target="_blank" rel="noopener">EPA Data</a></li>
 <li><strong>Format:</strong> Various</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -610,7 +610,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> U.S. Geological Survey</li>
 <li><strong>Description:</strong> Satellite imagery, aerial photography, cartographic products</li>
 <li><strong>Time Period:</strong> Historical to present</li>
-<li><strong>Access:</strong> [Earth Explorer](https://earthexplorer.usgs.gov/)</li>
+<li><strong>Access:</strong> <a href="https://earthexplorer.usgs.gov/" target="_blank" rel="noopener">Earth Explorer</a></li>
 <li><strong>Format:</strong> GeoTIFF, JPEG, various GIS formats</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -634,7 +634,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> OpenTopography</li>
 <li><strong>Description:</strong> High-resolution topographic data and digital elevation models</li>
 <li><strong>Time Period:</strong> Varies</li>
-<li><strong>Access:</strong> [OpenTopography](https://opentopography.org/)</li>
+<li><strong>Access:</strong> <a href="https://opentopography.org/" target="_blank" rel="noopener">OpenTopography</a></li>
 <li><strong>Format:</strong> Various GIS formats</li>
 <li><strong>License:</strong> Varies by dataset</li>
 </ul></div>
@@ -658,7 +658,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> U.S. Department of Housing and Urban Development</li>
 <li><strong>Description:</strong> Exposure to harmful toxins including air quality, carcinogenic, respiratory, and neurological hazards</li>
 <li><strong>Time Period:</strong> Varies</li>
-<li><strong>Access:</strong> [HUD Data](https://www.huduser.gov/)</li>
+<li><strong>Access:</strong> <a href="https://www.huduser.gov/" target="_blank" rel="noopener">HUD Data</a></li>
 <li><strong>Format:</strong> Various</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -720,7 +720,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> U.S. Environmental Protection Agency</li>
 <li><strong>Description:</strong> Nationwide data on development patterns, diversity of land use, street network design, and accessibility</li>
 <li><strong>Time Period:</strong> Updated periodically</li>
-<li><strong>Access:</strong> [Smart Location Database](https://www.epa.gov/smartgrowth/smart-location-mapping)</li>
+<li><strong>Access:</strong> <a href="https://www.epa.gov/smartgrowth/smart-location-mapping" target="_blank" rel="noopener">Smart Location Database</a></li>
 <li><strong>Format:</strong> Geodatabase, CSV</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -732,7 +732,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> U.S. Environmental Protection Agency</li>
 <li><strong>Description:</strong> Transit accessibility index comparing block groups within metropolitan regions</li>
 <li><strong>Time Period:</strong> Updated periodically</li>
-<li><strong>Access:</strong> [EPA Transit Access Data](https://www.epa.gov/smartgrowth/smart-location-mapping)</li>
+<li><strong>Access:</strong> <a href="https://www.epa.gov/smartgrowth/smart-location-mapping" target="_blank" rel="noopener">EPA Transit Access Data</a></li>
 <li><strong>Format:</strong> Geodatabase, CSV</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -744,7 +744,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> OpenStreetMap Foundation</li>
 <li><strong>Description:</strong> Collaborative mapping data including streets, buildings, points of interest</li>
 <li><strong>Time Period:</strong> Continuously updated</li>
-<li><strong>Access:</strong> [OpenStreetMap](https://www.openstreetmap.org/)</li>
+<li><strong>Access:</strong> <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a></li>
 <li><strong>Format:</strong> XML, PBF, various GIS formats</li>
 <li><strong>License:</strong> Open Database License (ODbL)</li>
 </ul></div>
@@ -768,7 +768,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> SafeGraph</li>
 <li><strong>Description:</strong> Points of interest, foot traffic patterns, and demographic data</li>
 <li><strong>Time Period:</strong> 2018-present</li>
-<li><strong>Access:</strong> [SafeGraph](https://www.safegraph.com/)</li>
+<li><strong>Access:</strong> <a href="https://www.safegraph.com/" target="_blank" rel="noopener">SafeGraph</a></li>
 <li><strong>Format:</strong> CSV, Parquet</li>
 <li><strong>License:</strong> Requires data agreement; free for academic research</li>
 </ul></div>
@@ -780,7 +780,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Foursquare</li>
 <li><strong>Description:</strong> Location data and venue information including restaurants, retail, services</li>
 <li><strong>Time Period:</strong> Current</li>
-<li><strong>Access:</strong> [Foursquare API](https://developer.foursquare.com/)</li>
+<li><strong>Access:</strong> <a href="https://developer.foursquare.com/" target="_blank" rel="noopener">Foursquare API</a></li>
 <li><strong>Format:</strong> JSON via API</li>
 <li><strong>License:</strong> Requires API key</li>
 </ul></div>
@@ -842,7 +842,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Centers for Disease Control and Prevention</li>
 <li><strong>Description:</strong> Census tract-level social vulnerability including socioeconomic status, household composition, housing, race/ethnicity, and health factors</li>
 <li><strong>Time Period:</strong> 2000, 2010, 2014, 2016, 2018, 2020</li>
-<li><strong>Access:</strong> [SVI Data Download](https://www.atsdr.cdc.gov/placeandhealth/svi/data_documentation_download.html)</li>
+<li><strong>Access:</strong> <a href="https://www.atsdr.cdc.gov/placeandhealth/svi/data_documentation_download.html" target="_blank" rel="noopener">SVI Data Download</a></li>
 <li><strong>Format:</strong> CSV, geodatabase, shapefiles</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -854,7 +854,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> University of Wisconsin School of Medicine and Public Health</li>
 <li><strong>Description:</strong> Neighborhood-level measure of socioeconomic disadvantage including income, education, employment, and housing quality</li>
 <li><strong>Time Period:</strong> Updated periodically</li>
-<li><strong>Access:</strong> [Neighborhood Atlas](https://www.neighborhoodatlas.medicine.wisc.edu/)</li>
+<li><strong>Access:</strong> <a href="https://www.neighborhoodatlas.medicine.wisc.edu/" target="_blank" rel="noopener">Neighborhood Atlas</a></li>
 <li><strong>Format:</strong> CSV, online mapping tool</li>
 <li><strong>License:</strong> Free for research use</li>
 </ul></div>
@@ -866,7 +866,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Public Health Alliance of Southern California</li>
 <li><strong>Description:</strong> Community conditions that predict life expectancy including economic, social, and environmental factors</li>
 <li><strong>Time Period:</strong> Updated periodically</li>
-<li><strong>Access:</strong> [Healthy Places Index](https://www.healthyplacesindex.org/)</li>
+<li><strong>Access:</strong> <a href="https://www.healthyplacesindex.org/" target="_blank" rel="noopener">Healthy Places Index</a></li>
 <li><strong>Format:</strong> Interactive map, CSV</li>
 <li><strong>License:</strong> Free for public use</li>
 </ul></div>
@@ -892,7 +892,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> U.S. Department of Agriculture Economic Research Service</li>
 <li><strong>Description:</strong> Low-income census tracts with limited access to supermarkets and healthy food sources</li>
 <li><strong>Time Period:</strong> Updated periodically</li>
-<li><strong>Access:</strong> [Food Access Research Atlas](https://www.ers.usda.gov/data-products/food-access-research-atlas/)</li>
+<li><strong>Access:</strong> <a href="https://www.ers.usda.gov/data-products/food-access-research-atlas/" target="_blank" rel="noopener">Food Access Research Atlas</a></li>
 <li><strong>Format:</strong> Excel, CSV, GIS files</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -904,7 +904,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> U.S. Department of Agriculture Food and Nutrition Service</li>
 <li><strong>Description:</strong> Locations of retailers authorized to accept SNAP benefits</li>
 <li><strong>Time Period:</strong> Updated monthly</li>
-<li><strong>Access:</strong> [SNAP Retailer Locator](https://www.fns.usda.gov/snap/retailer-locator)</li>
+<li><strong>Access:</strong> <a href="https://www.fns.usda.gov/snap/retailer-locator" target="_blank" rel="noopener">SNAP Retailer Locator</a></li>
 <li><strong>Format:</strong> CSV, API</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -968,7 +968,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Urban Displacement Project, Federal Reserve Banks, academic researchers</li>
 <li><strong>Description:</strong> Indicators of neighborhood gentrification and displacement risk</li>
 <li><strong>Time Period:</strong> Varies</li>
-<li><strong>Access:</strong> [Urban Displacement Project](https://www.urbandisplacement.org/)</li>
+<li><strong>Access:</strong> <a href="https://www.urbandisplacement.org/" target="_blank" rel="noopener">Urban Displacement Project</a></li>
 <li><strong>Format:</strong> Interactive maps, CSV, shapefiles</li>
 <li><strong>License:</strong> Varies</li>
 </ul></div>
@@ -992,7 +992,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Consumer Financial Protection Bureau</li>
 <li><strong>Description:</strong> Mortgage lending data including loan applications, originations, and denials</li>
 <li><strong>Time Period:</strong> 1975-present</li>
-<li><strong>Access:</strong> [FFIEC HMDA Data](https://ffiec.cfpb.gov/data-browser/)</li>
+<li><strong>Access:</strong> <a href="https://ffiec.cfpb.gov/data-browser/" target="_blank" rel="noopener">FFIEC HMDA Data</a></li>
 <li><strong>Format:</strong> CSV, API</li>
 <li><strong>License:</strong> Public domain</li>
 </ul></div>
@@ -1016,7 +1016,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Transit Center</li>
 <li><strong>Description:</strong> Accessibility to neighborhood amenities including colleges, hospitals, urgent care, parks, and supermarkets</li>
 <li><strong>Time Period:</strong> Varies</li>
-<li><strong>Access:</strong> [TED Database](https://tod.transitcenter.org/)</li>
+<li><strong>Access:</strong> <a href="https://tod.transitcenter.org/" target="_blank" rel="noopener">TED Database</a></li>
 <li><strong>Format:</strong> Interactive web tool</li>
 <li><strong>License:</strong> Varies</li>
 </ul></div>
@@ -1028,7 +1028,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <li><strong>Provider:</strong> Google Research</li>
 <li><strong>Description:</strong> Building footprints by type (residential, commercial, etc.) from satellite imagery</li>
 <li><strong>Time Period:</strong> Current</li>
-<li><strong>Access:</strong> [Open Buildings](https://sites.research.google/open-buildings/)</li>
+<li><strong>Access:</strong> <a href="https://sites.research.google/open-buildings/" target="_blank" rel="noopener">Open Buildings</a></li>
 <li><strong>Format:</strong> GeoJSON, CSV</li>
 <li><strong>License:</strong> CC BY 4.0</li>
 </ul></div>
@@ -1043,7 +1043,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <ul>
 <li><strong>Provider:</strong> University of Michigan</li>
 <li><strong>Description:</strong> Archive of social science data</li>
-<li><strong>Access:</strong> [ICPSR Website](https://www.icpsr.umich.edu/)</li>
+<li><strong>Access:</strong> <a href="https://www.icpsr.umich.edu/" target="_blank" rel="noopener">ICPSR Website</a></li>
 <li><strong>Format:</strong> Multiple formats</li>
 <li><strong>License:</strong> Varies; institutional membership may be required</li>
 </ul></div>
@@ -1054,7 +1054,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <ul>
 <li><strong>Provider:</strong> Harvard University</li>
 <li><strong>Description:</strong> Open research data repository</li>
-<li><strong>Access:</strong> [Dataverse](https://dataverse.harvard.edu/)</li>
+<li><strong>Access:</strong> <a href="https://dataverse.harvard.edu/" target="_blank" rel="noopener">Dataverse</a></li>
 <li><strong>Format:</strong> Various</li>
 <li><strong>License:</strong> Varies by dataset</li>
 </ul></div>
@@ -1065,7 +1065,7 @@ These datasets are actively used in ISSUES Lab research projects. They span publ
 <ul>
 <li><strong>Provider:</strong> Center for Open Science</li>
 <li><strong>Description:</strong> Research data, materials, and preprints</li>
-<li><strong>Access:</strong> [OSF.io](https://osf.io/)</li>
+<li><strong>Access:</strong> <a href="https://osf.io/" target="_blank" rel="noopener">OSF.io</a></li>
 <li><strong>Format:</strong> Various</li>
 <li><strong>License:</strong> Varies by project</li>
 </ul></div>

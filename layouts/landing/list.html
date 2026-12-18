@@ -1,0 +1,56 @@
+{{ define "main" }}
+<section class="page-banner">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="{{ "" | relURL }}">Home</a>
+      {{ with .Parent }}{{ if not .IsHome }} / <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
+      / {{ .Title }}
+    </div>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p>{{ . }}</p>{{ end }}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {{ with .Content }}
+      <div class="prose prose-wide" style="margin-bottom:36px;">{{ . }}</div>
+    {{ end }}
+
+    {{- $allAuthors := slice -}}
+    {{- range .Site.Sections -}}
+      {{- if eq .Section "authors" -}}
+        {{- $allAuthors = .Sections -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{ range .Params.sections }}
+      {{ if eq .block "people" }}
+        {{- $targetGroups := .content.user_groups -}}
+        {{- $matched := slice -}}
+        {{- range $allAuthors.ByWeight -}}
+          {{- $ug := .Params.user_groups -}}
+          {{- if and $ug $targetGroups -}}
+            {{- range $g := $targetGroups -}}
+              {{- if in $ug $g -}}
+                {{- $matched = $matched | append . -}}
+              {{- end -}}
+            {{- end -}}
+          {{- end -}}
+        {{- end -}}
+        {{ if gt (len $matched) 0 }}
+          <div class="team-grid">
+            {{ range $matched }}
+              {{ partial "member-card.html" (dict "author" .) }}
+            {{ end }}
+          </div>
+        {{ end }}
+      {{ end }}
+    {{ end }}
+
+    <div style="margin-top:40px;">
+      <a href="{{ "people/" | relURL }}" class="btn btn-outline">View Full Lab Directory →</a>
+    </div>
+  </div>
+</section>
+{{ end }}
