@@ -2,8 +2,8 @@
 <section class="page-banner">
   <div class="container">
     <div class="breadcrumb">
-      <a href="{{ "/" | relURL }}">Home</a> /
-      <a href="{{ "/research-themes/" | relURL }}">Research Themes</a> /
+      <a href="{{ "" | relURL }}">Home</a> /
+      <a href="{{ "research-themes/" | relURL }}">Research Themes</a> /
       Group {{ .Params.code }}
     </div>
     <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px; flex-wrap:wrap;">
@@ -43,7 +43,7 @@
           <span class="eyebrow">Working Group</span>
           <h2 class="section-title" style="font-size:1.85rem;">Group Members ({{ len .Params.members }})</h2>
         </div>
-        <a href="{{ "/people/" | relURL }}" class="link-arrow">Full lab directory →</a>
+        <a href="{{ "people/" | relURL }}" class="link-arrow">Full lab directory →</a>
       </div>
 
       <div class="team-grid">
@@ -57,7 +57,7 @@
     </div>
 
     <div style="margin-top:48px;">
-      <a href="{{ "/research-themes/" | relURL }}" class="btn btn-outline">← Back to all Research Themes</a>
+      <a href="{{ "research-themes/" | relURL }}" class="btn btn-outline">← Back to all Research Themes</a>
     </div>
   </div>
 </section>

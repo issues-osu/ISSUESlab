@@ -10,8 +10,8 @@
         Translating structural inequality into social and legal policy. We apply spatial statistics, geospatial AI (GeoAI), causal inference, and machine learning to understand how neighborhood environments shape health, safety, and well-being.
       </p>
       <div class="hero-actions">
-        <a href="{{ "/research-themes/" | relURL }}" class="btn btn-primary">Explore Research Themes →</a>
-        <a href="{{ "/resources/datasets/" | relURL }}" class="btn btn-outline-light">Discover Data Sources</a>
+        <a href="{{ "research-themes/" | relURL }}" class="btn btn-primary">Explore Research Themes →</a>
+        <a href="{{ "resources/datasets/" | relURL }}" class="btn btn-outline-light">Discover Data Sources</a>
       </div>
     </div>
 
@@ -19,7 +19,7 @@
       <img src="{{ "media/issues_banner_new.png" | relURL }}" alt="ISSUES Lab — Investigating Spatial Structures in Urban Environments">
       <div class="hero-visual-caption">
         <span>Colleges of Social Work &amp; Public Health</span>
-        <a href="{{ "/about/" | relURL }}" style="color:#FFD6DE; font-weight:700;">About the Lab →</a>
+        <a href="{{ "about/" | relURL }}" style="color:#FFD6DE; font-weight:700;">About the Lab →</a>
       </div>
     </div>
   </div>
@@ -79,7 +79,7 @@
         <h2 class="section-title">A Research Hub for Understanding &amp; Shaping Communities</h2>
         <p class="section-lead">Explore our seven substantive working groups (a–g) and three cross-cutting methodological tracks (a–g, h, i).</p>
       </div>
-      <a href="{{ "/research-themes/" | relURL }}" class="link-arrow">View all 10 groups →</a>
+      <a href="{{ "research-themes/" | relURL }}" class="link-arrow">View all 10 groups →</a>
     </div>
 
     {{- $themes := where .Site.RegularPages "Section" "research-themes" -}}
@@ -100,7 +100,7 @@
         <h2 class="section-title">Latest News from the Lab</h2>
         <p class="section-lead">Recent publications, conference presentations, fellowships, awards, and media coverage.</p>
       </div>
-      <a href="{{ "/news/" | relURL }}" class="link-arrow">All news &amp; updates →</a>
+      <a href="{{ "news/" | relURL }}" class="link-arrow">All news &amp; updates →</a>
     </div>
 
     {{- $news := first 3 (where .Site.RegularPages "Section" "news").ByDate.Reverse -}}
@@ -163,7 +163,7 @@
         <h2 class="section-title">Featured Publications</h2>
         <p class="section-lead">Peer-reviewed studies applying spatial epidemiology, machine learning, and multilevel modeling.</p>
       </div>
-      <a href="{{ "/publication/" | relURL }}" class="link-arrow">View all publications →</a>
+      <a href="{{ "publication/" | relURL }}" class="link-arrow">View all publications →</a>
     </div>
 
     {{- $pubs := first 4 (where (where .Site.RegularPages "Section" "publication") ".Params.featured" true).ByDate.Reverse -}}
@@ -199,21 +199,21 @@
         <span class="pill" style="align-self:flex-start; margin-bottom:14px;">Data Catalogue</span>
         <h3>Curated Data Sources</h3>
         <p>Comprehensive directory of public health, environmental justice, housing, built environment, satellite, and education datasets beyond the Census.</p>
-        <a href="{{ "/resources/datasets/" | relURL }}" class="link-arrow">Browse Data Sources →</a>
+        <a href="{{ "resources/datasets/" | relURL }}" class="link-arrow">Browse Data Sources →</a>
       </div>
 
       <div class="resource-box">
         <span class="pill" style="align-self:flex-start; margin-bottom:14px;">Reproducible Science</span>
         <h3>Data &amp; Code Repositories</h3>
         <p>Open-source R and Python scripts, spatial modeling pipelines, and replication packages accompanying ISSUES Lab manuscripts and briefs.</p>
-        <a href="{{ "/data-code/" | relURL }}" class="link-arrow">Explore Data &amp; Code →</a>
+        <a href="{{ "data-code/" | relURL }}" class="link-arrow">Explore Data &amp; Code →</a>
       </div>
 
       <div class="resource-box">
         <span class="pill" style="align-self:flex-start; margin-bottom:14px;">Capacity Building</span>
         <h3>Tutorials &amp; Guides</h3>
         <p>Step-by-step spatial analysis, GIS, legal caselaw analysis, and statistical modeling tutorials created for our lab and broader community.</p>
-        <a href="{{ "/resources/tutorials/" | relURL }}" class="link-arrow">View Tutorials →</a>
+        <a href="{{ "resources/tutorials/" | relURL }}" class="link-arrow">View Tutorials →</a>
       </div>
     </div>
   </div>
@@ -228,7 +228,7 @@
         <h2 class="section-title">Recent &amp; Upcoming Talks</h2>
         <p class="section-lead">Presentations at APHA, AERA, APA, SDSS, and invited university seminars.</p>
       </div>
-      <a href="{{ "/event/" | relURL }}" class="link-arrow">All talks &amp; events →</a>
+      <a href="{{ "event/" | relURL }}" class="link-arrow">All talks &amp; events →</a>
     </div>
 
     {{- $events := first 3 (where .Site.RegularPages "Section" "event").ByDate.Reverse -}}
@@ -260,7 +260,7 @@
         <h2 class="section-title">Meet our team</h2>
         <p class="section-lead">Faculty, doctoral candidates, graduate researchers, and undergraduates united by a shared commitment to social justice.</p>
       </div>
-      <a href="{{ "/people/" | relURL }}" class="link-arrow">Meet the full team →</a>
+      <a href="{{ "people/" | relURL }}" class="link-arrow">Meet the full team →</a>
     </div>
 
     {{- $allAuthors := slice -}}

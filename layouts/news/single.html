@@ -1,7 +1,7 @@
 {{ define "main" }}
 <section class="page-banner">
   <div class="container">
-    <div class="breadcrumb"><a href="{{ "/" | relURL }}">Home</a> / <a href="{{ "/news/" | relURL }}">News</a></div>
+    <div class="breadcrumb"><a href="{{ "" | relURL }}">Home</a> / <a href="{{ "news/" | relURL }}">News</a></div>
     <div class="meta-row" style="margin-bottom:12px;">
       <span class="pill">{{ .Date.Format "January 2, 2006" }}</span>
       {{ range .Params.tags }}<span class="pill pill-gray">{{ . }}</span>{{ end }}
@@ -33,7 +33,7 @@
     {{ end }}
 
     <div style="margin-top:36px;">
-      <a href="{{ "/news/" | relURL }}" class="btn btn-outline">← Back to all News</a>
+      <a href="{{ "news/" | relURL }}" class="btn btn-outline">← Back to all News</a>
     </div>
   </div>
 </section>

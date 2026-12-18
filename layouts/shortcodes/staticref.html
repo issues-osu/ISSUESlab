@@ -1,1 +1,1 @@
-<a href="{{ .Get 0 | relURL }}"{{ with .Get 1 }} {{ . | safeHTMLAttr }}{{ end }}>{{ .Inner | markdownify }}</a>
+<a href="{{ strings.TrimPrefix "/" (.Get 0) | relURL }}"{{ with .Get 1 }} {{ . | safeHTMLAttr }}{{ end }}>{{ .Inner | markdownify }}</a>

@@ -1,7 +1,7 @@
 {{ define "main" }}
 <section class="page-banner">
   <div class="container">
-    <div class="breadcrumb"><a href="{{ "/" | relURL }}">Home</a> / Our Work</div>
+    <div class="breadcrumb"><a href="{{ "" | relURL }}">Home</a> / Our Work</div>
     <h1>{{ .Title }}</h1>
     {{ with .Params.subtitle }}<p>{{ . }}</p>{{ end }}
   </div>
@@ -23,9 +23,9 @@
           {{- $slug := path.Base (path.Dir .File.Path) -}}
           {{- $imgURL := "" -}}
           {{- if fileExists (printf "static/images/themes/%s.jpg" $slug) -}}
-            {{- $imgURL = printf "/images/themes/%s.jpg" $slug -}}
+            {{- $imgURL = printf "images/themes/%s.jpg" $slug -}}
           {{- else if fileExists (printf "static/images/themes/%s.png" $slug) -}}
-            {{- $imgURL = printf "/images/themes/%s.png" $slug -}}
+            {{- $imgURL = printf "images/themes/%s.png" $slug -}}
           {{- end -}}
           <article class="editorial-card">
             <a href="{{ .RelPermalink }}">
@@ -60,9 +60,9 @@
           {{- $slug := path.Base (path.Dir .File.Path) -}}
           {{- $imgURL := "" -}}
           {{- if fileExists (printf "static/images/themes/%s.jpg" $slug) -}}
-            {{- $imgURL = printf "/images/themes/%s.jpg" $slug -}}
+            {{- $imgURL = printf "images/themes/%s.jpg" $slug -}}
           {{- else if fileExists (printf "static/images/themes/%s.png" $slug) -}}
-            {{- $imgURL = printf "/images/themes/%s.png" $slug -}}
+            {{- $imgURL = printf "images/themes/%s.png" $slug -}}
           {{- end -}}
           <article class="editorial-card">
             <a href="{{ .RelPermalink }}">

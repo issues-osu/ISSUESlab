@@ -41,81 +41,81 @@ menu:
   main:
     - name: "Research Hub"
       identifier: "research"
-      url: "/research-themes/"
+      url: "research-themes/"
       weight: 10
     - name: "Research Themes"
       parent: "research"
-      url: "/research-themes/"
+      url: "research-themes/"
       weight: 11
     - name: "Publications"
       parent: "research"
-      url: "/publication/"
+      url: "publication/"
       weight: 12
     - name: "Presentations"
       parent: "research"
-      url: "/presentations/"
+      url: "presentations/"
       weight: 13
     - name: "Policy Briefs"
       parent: "research"
-      url: "/policy-briefs/"
+      url: "policy-briefs/"
       weight: 14
     - name: "Works in Progress"
       parent: "research"
-      url: "/works-in-progress/"
+      url: "works-in-progress/"
       weight: 15
 
     - name: "Data & Resources"
       identifier: "resources"
-      url: "/resources/datasets/"
+      url: "resources/datasets/"
       weight: 20
     - name: "Curated Data Sources"
       parent: "resources"
-      url: "/resources/datasets/"
+      url: "resources/datasets/"
       weight: 21
     - name: "Data & Code"
       parent: "resources"
-      url: "/data-code/"
+      url: "data-code/"
       weight: 22
     - name: "Tutorials"
       parent: "resources"
-      url: "/resources/tutorials/"
+      url: "resources/tutorials/"
       weight: 23
 
     - name: "News & Events"
       identifier: "news"
-      url: "/news/"
+      url: "news/"
       weight: 30
     - name: "Latest News"
       parent: "news"
-      url: "/news/"
+      url: "news/"
       weight: 31
     - name: "Talks & Events"
       parent: "news"
-      url: "/event/"
+      url: "event/"
       weight: 32
     - name: "Blog"
       parent: "news"
-      url: "/post/"
+      url: "post/"
       weight: 33
 
     - name: "People"
       identifier: "people"
-      url: "/people/"
+      url: "people/"
       weight: 40
 
     - name: "About"
       identifier: "about"
-      url: "/about/"
+      url: "about/"
       weight: 50
     - name: "About the Lab"
       parent: "about"
-      url: "/about/"
+      url: "about/"
       weight: 51
     - name: "Our Work"
       parent: "about"
-      url: "/our-work/"
+      url: "our-work/"
       weight: 52
     - name: "Shared Goals & Values"
       parent: "about"
-      url: "/community/"
+      url: "community/"
       weight: 53
