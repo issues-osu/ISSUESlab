@@ -1,5 +1,5 @@
 ---
-title: "Congratulations to Dr. Gia Barboza-Salerno on Receiving the Innovation Award at the 2026 National Research Conference for the Prevention of Firearm-Related Harms"
+title: "Congratulations to the ISSUES Lab Team on Receiving the Innovation Award at the 2026 National Research Conference for the Prevention of Firearm-Related Harms"
 date: 2026-12-12
 draft: false
 authors:
@@ -17,21 +17,21 @@ tags:
   - "Firearm Violence"
   - "GeoAI"
   - "Conference"
-summary: "Dr. Gia Barboza-Salerno received the Innovation Award at the 2026 National Research Conference for the Prevention of Firearm-Related Harms (Dec. 9–11, 2026, Baltimore, MD) for two studies—with presentation slides available to download."
+summary: "Congratulations to the ISSUES Lab team—Gia Barboza-Salerno, Taylor Harrington, Malcolm McCarthy, Amy Watson-Grace, Bruna Atalaya de Almeida Rocha, Zahra Alhajjaj, Keith Warren, and Karla Shockley McCarthy—on receiving the 2026 Innovation Award in Baltimore, MD!"
 ---
 
-We are proud to congratulate **Dr. Gia Elise Barboza-Salerno**, Director of the ISSUES Lab, on receiving the **Innovation Award** at the **[2026 National Research Conference for the Prevention of Firearm-Related Harms](https://www.firearmresearchsociety.org/2026-conference-details)**, hosted by the Research Society for the Prevention of Firearm-Related Harms on **December 9–11, 2026 in Baltimore, Maryland**!
+We are thrilled to congratulate the **ISSUES Lab research team**—**Dr. Gia Elise Barboza-Salerno**, **Taylor Harrington**, **Malcolm McCarthy**, **Dr. Amy Watson-Grace**, **Bruna Atalaya de Almeida Rocha**, **Zahra Alhajjaj**, **Dr. Keith Warren**, and **Dr. Karla Shockley McCarthy**—on receiving the **Innovation Award** at the **[2026 National Research Conference for the Prevention of Firearm-Related Harms](https://www.firearmresearchsociety.org/2026-conference-details)**, hosted by the Research Society for the Prevention of Firearm-Related Harms on **December 9–11, 2026 in Baltimore, Maryland**!
 
-The award recognizes two innovative ISSUES Lab presentations advancing geospatial artificial intelligence (GeoAI), spatial risk modeling, and national firearm injury surveillance. Both slide decks are available to download below:
+This team award recognizes two collaborative ISSUES Lab studies advancing geospatial artificial intelligence (GeoAI), spatial risk modeling, and national firearm injury surveillance. Both presentation slide decks are available to download below:
 
 ---
 
 ### 1. Place, Risk, and Firearm Violence *(Thursday, December 10, 2026 — 9:15 AM)*
 
 **Can Geospatial Foundation Models Identify Neighborhood Firearm Homicide Risk? Comparing Learned Spatial Representations to Traditional Neighborhood Measures of Social, Economic, and Built Environmental Conditions in Chicago**  
-*Gia Elise Barboza-Salerno, JD, PhD & Taylor Harrington, MS — The Ohio State University*
+*Authors: Dr. Gia Elise Barboza-Salerno & Taylor Harrington — The Ohio State University*
 
-This study evaluates whether learned spatial representations from geospatial foundation models can capture neighborhood-level firearm homicide risk in Chicago alongside—and compared against—traditional socioeconomic and built-environment measures.
+This study evaluates whether learned spatial representations from geospatial foundation models can identify neighborhood-level firearm homicide risk in Chicago alongside—and compared against—traditional socioeconomic and built-environment measures.
 
 📥 **[Download Presentation Slides (PPTX)](Dec10.915.Barboza-Salerno.Place.Risk.And.Firearm.Violence.pptx)**
 
@@ -40,9 +40,9 @@ This study evaluates whether learned spatial representations from geospatial fou
 ### 2. AI and Emerging Data *(Friday, December 11, 2026 — 9:30 AM)*
 
 **Racial and Ethnic Disparities in Non-Fatal Self-Inflicted Firearm Injuries Among Adults in the United States, 2000–2021**  
-*Gia Elise Barboza-Salerno, JD, PhD; Malcolm McCarthy; Amy Watson-Grace; Taylor Harrington; Bruna Atalaya de Almeida Rocha; Zahra Alhajjaj; Keith Warren; & Karla Shockley McCarthy — The Ohio State University*
+*Authors: Dr. Gia Elise Barboza-Salerno, Malcolm McCarthy, Dr. Amy Watson-Grace, Taylor Harrington, Bruna Atalaya de Almeida Rocha, Zahra Alhajjaj, Dr. Keith Warren, & Dr. Karla Shockley McCarthy — The Ohio State University*
 
-Examining more than two decades of national data (2000–2021), this study documents widening racial and ethnic disparities in non-fatal self-inflicted firearm injuries among U.S. adults and highlights urgent implications for equitable suicide and firearm-harm prevention.
+Examining more than two decades of national data (2000–2021), this collaborative study documents widening racial and ethnic disparities in non-fatal self-inflicted firearm injuries among U.S. adults and highlights urgent implications for equitable suicide and firearm-harm prevention.
 
 📥 **[Download Presentation Slides (PPTX)](Dec11.930AM.Barboza-Salerno.AI__and_Emerging_Data.pptx)**
 
@@ -50,4 +50,4 @@ Examining more than two decades of national data (2000–2021), this study docum
 
 🔗 **[View Official 2026 Conference Details](https://www.firearmresearchsociety.org/2026-conference-details)**
 
-Congratulations to Dr. Barboza-Salerno and the entire ISSUES Lab research team on this outstanding national recognition!
+Congratulations to the entire ISSUES Lab team on this well-deserved national honor!
