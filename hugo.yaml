@@ -23,7 +23,9 @@ markup:
     renderer:
       unsafe: true
   highlight:
-    style: github
+    style: github-dark
+    noClasses: true
+    tabWidth: 2
 
 taxonomies:
   tag: tags
