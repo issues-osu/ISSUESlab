@@ -80,6 +80,10 @@ menu:
       parent: "resources"
       url: "resources/tutorials/"
       weight: 23
+    - name: "SW 8409: Statistics II (Spring 2027)"
+      parent: "resources"
+      url: "https://issues-osu.github.io/statsii-spring2027/"
+      weight: 24
 
     - name: "News & Events"
       identifier: "news"

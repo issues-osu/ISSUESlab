@@ -112,6 +112,10 @@ Their research utilizes nationally representative datasets and administrative re
 
 {{< icon name="download" pack="fas" >}} Download my {{< staticref "uploads/cv.pdf" "newtab" >}}resumé{{< /staticref >}}.
 
+### Teaching
+
+* **[SW 8409: Statistics for Social Work Research (Spring 2027)](https://issues-osu.github.io/statsii-spring2027/)** — Doctoral and graduate statistics course integrating interactive RevealJS lectures, hands-on R Markdown labs, and real community datasets (College of Social Work, The Ohio State University).
+
 ### Additional appointments
 
 * [Center for Regional and Urban Analysis (CURA)](https://cura.osu.edu/), Affiliated Faculty, The Ohio State University

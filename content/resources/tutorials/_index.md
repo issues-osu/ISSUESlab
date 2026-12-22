@@ -5,6 +5,23 @@ summary: "Learn how to work with large datasets, legal databases, and advanced a
 weight: 20
 ---
 
+## Course Websites & Teaching
+
+### [SW 8409: Statistics for Social Work Research (Spring 2027)](https://issues-osu.github.io/statsii-spring2027/)
+
+**Doctoral & Graduate Social Work Statistics — The Ohio State University College of Social Work**
+
+Taught by Dr. Gia Elise Barboza-Salerno (Tuesdays, 10:00 AM–12:45 PM, Stillman Hall 444; January 11 – April 26, 2027). Includes:
+
+- Interactive RevealJS lecture decks (Simple & Multiple Linear Regression, Effect Sizes & Diagnostics, Dummy Variables & Interactions, Logistic Regression, Mediation & Suppression, Moderation & Johnson-Neyman, Exploratory Factor Analysis, Latent Class Analysis, and Network Science)
+- Step-by-step R Markdown (`.Rmd`) weekly labs built for students brand new to R
+- 15 real, de-identified community, child welfare, climate justice, violence, mental health, and overdose datasets
+- Dedicated module on AI & Machine Learning in Social Work Research
+
+[Open SW 8409 (Spring 2027) Course Website →](https://issues-osu.github.io/statsii-spring2027/)
+
+---
+
 ## Data Analysis Tutorials
 
 Our lab has developed comprehensive tutorials to help researchers work with complex datasets and analytical tools. These step-by-step guides include code examples, best practices, and real-world applications.
