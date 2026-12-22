@@ -8,7 +8,7 @@ authors:
   - "taylor-harrington"
   - "Charis Stanek"
   - "Sharefa A. Duhaney"
-  - "Scottye J. Cash"
+  - "scottye-cash"
   - "Vincent J. Palusci"
 publication_types:
   - "2"

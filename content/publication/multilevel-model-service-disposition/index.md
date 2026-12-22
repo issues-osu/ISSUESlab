@@ -8,7 +8,7 @@ authors:
   - "Jacquelyn C.A. Meshelemiah"
   - "Charis Stanek"
   - "Sharefa Duhaney"
-  - "Scottye Cash"
+  - "scottye-cash"
 publication_types:
   - "2"
 publication: "In *Child Maltreatment*"
