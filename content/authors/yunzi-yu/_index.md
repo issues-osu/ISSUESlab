@@ -30,7 +30,7 @@ social:
   link: "mailto:yu.2653@osu.edu"
 email: "yu.2653@osu.edu"
 user_groups:
-- Graduate Students
+- Alumni
 ---
 
 Yunzi Yu, MSW, is a PhD student in the College of Social Work at The Ohio State University. Her research focuses on exploring family resilience and developing strength-based interventions for families raising children with developmental disabilities, particularly for early childhood.
